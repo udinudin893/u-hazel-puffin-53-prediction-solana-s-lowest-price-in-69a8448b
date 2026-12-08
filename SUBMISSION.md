@@ -8,8 +8,11 @@
 - Quota (API): can_submit=true, day cap 5 left 5, hard limit 40 left 40
 - Repo: https://github.com/udinudin893/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b
 - Commit sha: 382cc378c4e7ce5b803c4140b197d1d8c3f03833 (after panel revision; content commit e9cbe566)
-- Submission ID: (to be filled by parent)
-- Claim code: (to be filled by parent)
+- Submission ID: 01a2561f-53b9-77fc-93a8-448325eae893
+- Claim code: AF-SEZG7-6M91M-3PGDK-W78CR (keep private — only the entrant sees it)
+- Bundle: ~/.makefun/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b-bundle.tar.gz, sha256 d908bee5aacd2e375f7ea308d3e2b98be4bf3788cf41f969a82ad15ae376c134 (2 sessions: builder + parent, usage rows attached; prompt-origin scheduled — kit refused handed-off with no parent chain)
+- Server checks: ALL PASS (stage checked, confirmed at submit 21:47 WIB). Local check: 14 passed, 0 failed.
+- Blind rounds: counts from round 1 of 3 (cutoff 9 Dec 05:10 WIB). Result due: final at deadline 9 Dec 21:10 WIB; result posted by 31 Dec 2026.
 
 ## Candidates
 
